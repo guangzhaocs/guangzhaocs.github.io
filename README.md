@@ -1,2 +1,1 @@
-# guangzhaocs.github.io
-Personal website
+https://guangzhaocs.github.io
